@@ -19,14 +19,14 @@
 - Build/test command (env per `CLAUDE.md`):
   ```bash
   export MAMBA_ROOT_PREFIX=/opt/micromamba
-  micromamba run -n ros2 bash -lc 'cd /home/cona/kangj/se-mppi-nav2 && \
+  micromamba run -n ros2 bash -lc 'cd /home/user/kangj/se-mppi-nav2 && \
     colcon build --packages-select nav2_se_controller && \
     colcon test --packages-select nav2_se_controller --event-handlers console_direct+'
   ```
   (Local non-root prefix may be `$HOME/micromamba` — use whatever `scripts/setup_ros2_env.sh` printed.)
 - Run a single gtest case during TDD:
   ```bash
-  micromamba run -n ros2 bash -lc 'cd /home/cona/kangj/se-mppi-nav2 && \
+  micromamba run -n ros2 bash -lc 'cd /home/user/kangj/se-mppi-nav2 && \
     ./build/nav2_se_controller/test_nav2_se_controller --gtest_filter=<Suite.Case>'
   ```
 - Work on branch `claude/fervent-newton-lbo96`; **do not push** unless asked.
@@ -82,7 +82,7 @@ TEST(CbfResultDefaults, VyDefaultsToZero)
 
 - [ ] **Step 2: Run tests to verify they fail (compile error)**
 
-Run: `micromamba run -n ros2 bash -lc 'cd /home/cona/kangj/se-mppi-nav2 && colcon build --packages-select nav2_se_controller'`
+Run: `micromamba run -n ros2 bash -lc 'cd /home/user/kangj/se-mppi-nav2 && colcon build --packages-select nav2_se_controller'`
 Expected: FAIL — `Drivetrain` not declared / no member `vy`/`vy_max`/`w_vy`.
 
 - [ ] **Step 3: Add the enum and fields**
@@ -415,7 +415,7 @@ CbfSafetyFilter::Result CbfSafetyFilter::filter(
 
 - [ ] **Step 3: Build**
 
-Run: `micromamba run -n ros2 bash -lc 'cd /home/cona/kangj/se-mppi-nav2 && colcon build --packages-select nav2_se_controller'`
+Run: `micromamba run -n ros2 bash -lc 'cd /home/user/kangj/se-mppi-nav2 && colcon build --packages-select nav2_se_controller'`
 Expected: build succeeds.
 
 - [ ] **Step 4: Run the full existing CBF suite (regression gate)**
@@ -534,7 +534,7 @@ TEST(CbfOmni, HeadingRateDecoupledFromAvoidance)
 
 - [ ] **Step 2: Run to verify they fail (compile error)**
 
-Run: `micromamba run -n ros2 bash -lc 'cd /home/cona/kangj/se-mppi-nav2 && colcon build --packages-select nav2_se_controller'`
+Run: `micromamba run -n ros2 bash -lc 'cd /home/user/kangj/se-mppi-nav2 && colcon build --packages-select nav2_se_controller'`
 Expected: FAIL — no 4-velocity-arg `filter` / 3-velocity-arg `barrierResidual` overload.
 
 - [ ] **Step 3: Declare the overloads in the header**
@@ -687,12 +687,12 @@ In `config/nav2_se_controller_params.yaml`, after the `se_cbf_slack_weight` line
 
 - [ ] **Step 4: Build and confirm the plugin still loads**
 
-Run: `micromamba run -n ros2 bash -lc 'cd /home/cona/kangj/se-mppi-nav2 && colcon build --packages-select nav2_se_controller && ./build/nav2_se_controller/test_plugin_load'`
+Run: `micromamba run -n ros2 bash -lc 'cd /home/user/kangj/se-mppi-nav2 && colcon build --packages-select nav2_se_controller && ./build/nav2_se_controller/test_plugin_load'`
 Expected: build succeeds; `test_plugin_load` PASS (controller + critic load via pluginlib).
 
 - [ ] **Step 5: Full test sweep**
 
-Run: `micromamba run -n ros2 bash -lc 'cd /home/cona/kangj/se-mppi-nav2 && colcon test --packages-select nav2_se_controller --event-handlers console_direct+ && colcon test-result --verbose'`
+Run: `micromamba run -n ros2 bash -lc 'cd /home/user/kangj/se-mppi-nav2 && colcon test --packages-select nav2_se_controller --event-handlers console_direct+ && colcon test-result --verbose'`
 Expected: all tests PASS (gtest + linters); no regressions.
 
 - [ ] **Step 6: Commit**

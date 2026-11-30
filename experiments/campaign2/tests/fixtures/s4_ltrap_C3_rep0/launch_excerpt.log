@@ -36,4 +36,4 @@
 [component_container_isolated-5] [INFO] [1792603420.301398179] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
 [component_container_isolated-5] [INFO] [1792603420.301362982] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
 [component_container_isolated-5] Magick: abort due to signal 11 (SIGSEGV) "Segmentation Fault"...
-[ERROR] [component_container_isolated-5]: process has died [pid 1940142, exit code -6, cmd '/home/cona/micromamba/envs/semppi_rerun/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_t2wi8y1w --params-file /tmp/launch_params_yoor0_i_ -r /tf:=tf -r /tf_static:=tf_static'].
+[ERROR] [component_container_isolated-5]: process has died [pid 1940142, exit code -6, cmd '/home/user/micromamba/envs/semppi_rerun/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_t2wi8y1w --params-file /tmp/launch_params_yoor0_i_ -r /tf:=tf -r /tf_static:=tf_static'].

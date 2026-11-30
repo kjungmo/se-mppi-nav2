@@ -1,4 +1,4 @@
-List of packages in environment: "/home/cona/micromamba/envs/semppi_rerun"
+List of packages in environment: "/home/user/micromamba/envs/semppi_rerun"
 
   Name                                         Version             Build                  Channel        
 ───────────────────────────────────────────────────────────────────────────────────────────────────────────
