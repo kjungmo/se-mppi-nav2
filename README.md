@@ -167,11 +167,14 @@ coordinated gain.
    `/home/user` (the same length) in the committed logs and records, including
    `raw_trials.tar.gz` and the `*.log.gz` files. No measured value changed.
    `experiments/campaign2/PATH_REDACTION.tsv` lists the old and the new sha256 of every changed
-   file and archive member. `raw_trials.tar.gz.sha256` and the `sha256 of the full launch log`
+   data file and archive member. The `.gz` files were compressed again, so their header bytes differ
+   too: 62 of the `*.log.gz` files no longer store a file name and time, and the other 92 store
+   another operating-system byte. `raw_trials.tar.gz.sha256` and the `sha256 of the full launch log`
    lines in `experiments/campaign2/logs/` hold the new values. `FREEZE_MANIFEST.json`, the
    pre-registrations and the tag are not edited, so plain `--check` also reports the frozen
-   fixture `launch_excerpt.log` under `experiments/campaign2/tests/`; `SOURCE.txt` beside it quotes the sha256 of the
-   files before the replacement. The files as first recorded are at commit 4c4751b.
+   fixture `launch_excerpt.log` under `experiments/campaign2/tests/`; `SOURCE.txt` beside it
+   describes the files before the replacement: its sha256 values and the word "unedited" do not hold
+   for the replaced path. The files as first recorded are at commit 4c4751b.
 6. **Committed benchmark artifacts.** The 1,200-trial randomized 2D benchmark
    ships its raw per-trial CSV, summary, statistics, tables, and figures; a
    number guard (`scripts/check_paper_numbers.py`) asserts that every headline
