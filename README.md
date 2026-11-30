@@ -687,7 +687,7 @@ not reached.
 
 The manuscript is a preprint: **"SE-MPPI: Online Local-Minima Escape for a Nav2-Native MPPI
 Controller, with a CBF Safety Filter."** Version 2 was posted on Preprints.org on
-2026-11-23 (not peer reviewed):
+2026-11-20 (not peer reviewed):
 [doi:10.20944/preprints202611.0375.v2](https://doi.org/10.20944/preprints202611.0375.v2).
 Version 1 (posted 2026-11-04, under the title "SE-MPPI: Coordinating Online
 Local-Minima Escape with Control-Barrier-Function Safety in a Nav2-Native
