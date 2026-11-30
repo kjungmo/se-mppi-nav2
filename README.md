@@ -170,7 +170,7 @@ coordinated gain.
    file and archive member. `raw_trials.tar.gz.sha256` and the `sha256 of the full launch log`
    lines in `experiments/campaign2/logs/` hold the new values. `FREEZE_MANIFEST.json`, the
    pre-registrations and the tag are not edited, so plain `--check` also reports the frozen
-   fixture `s4_ltrap_C3_rep0/launch_excerpt.log`; `SOURCE.txt` beside it quotes the sha256 of the
+   fixture `launch_excerpt.log` under `experiments/campaign2/tests/`; `SOURCE.txt` beside it quotes the sha256 of the
    files before the replacement. The files as first recorded are at commit 4c4751b.
 6. **Committed benchmark artifacts.** The 1,200-trial randomized 2D benchmark
    ships its raw per-trial CSV, summary, statistics, tables, and figures; a
