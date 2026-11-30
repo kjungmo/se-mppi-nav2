@@ -162,6 +162,16 @@ coordinated gain.
    describes the tag: `python3 experiments/campaign2/freeze_manifest.py --check --ref
    campaign2-controller` passes on any checkout that has the tag. Plain `--check` reports
    `changed:` for those three files on this branch.
+
+   On 2026-11-30 the home directory of the machine that ran the experiments was replaced by
+   `/home/user` (the same length) in the committed logs and records, including
+   `raw_trials.tar.gz` and the `*.log.gz` files. No measured value changed.
+   `experiments/campaign2/PATH_REDACTION.tsv` lists the old and the new sha256 of every changed
+   file and archive member. `raw_trials.tar.gz.sha256` and the `sha256 of the full launch log`
+   lines in `experiments/campaign2/logs/` hold the new values. `FREEZE_MANIFEST.json`, the
+   pre-registrations and the tag are not edited, so plain `--check` also reports the frozen
+   fixture `s4_ltrap_C3_rep0/launch_excerpt.log`; `SOURCE.txt` beside it quotes the sha256 of the
+   files before the replacement. The files as first recorded are at commit 4c4751b.
 6. **Committed benchmark artifacts.** The 1,200-trial randomized 2D benchmark
    ships its raw per-trial CSV, summary, statistics, tables, and figures; a
    number guard (`scripts/check_paper_numbers.py`) asserts that every headline

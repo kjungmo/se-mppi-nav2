@@ -118,7 +118,7 @@ stall counter does not move, entrapment is never declared, the critic never
 injects escape costs, and the coordinator never raises the gain.
 
 Unit test (scratch file
-`/home/cona/.claude/jobs/c7546c85/tmp/subM/rc_test/test_root_cause.cpp`, built
+`/home/user/.claude/jobs/c7546c85/tmp/subM/rc_test/test_root_cause.cpp`, built
 on 2026-10-18 against commit be44115 of this branch in a copy of the package;
 not added to the branch, because the registered trials ran on this commit and
 the test belongs with a fix): `RootCause.WhenTheBaseControllerThrowsTheDetectorNeverAdvances`

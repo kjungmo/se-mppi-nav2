@@ -1,4 +1,4 @@
-[INFO] [launch]: All log files can be found below /home/cona/.ros/log/2026-07-03-02-22-15-322276-DESKTOP-KCD7BRS-518210
+[INFO] [launch]: All log files can be found below /home/user/.ros/log/2026-07-03-02-22-15-322276-DESKTOP-KCD7BRS-518210
 [INFO] [launch]: Default logging verbosity is set to INFO
 [INFO] [gz-1]: process started with pid [518240]
 [INFO] [robot_state_publisher-2]: process started with pid [518242]
@@ -7,7 +7,7 @@
 [INFO] [component_container_isolated-5]: process started with pid [518248]
 [robot_state_publisher-2] [INFO] [1783012936.212840740] [robot_state_publisher]: Robot initialized
 [create-3] [INFO] [1783012936.238305569] [ros_gz_sim]: Requesting list of world names.
-[component_container_isolated-5] [INFO] [1783012936.381300811] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libmap_server_core.so
+[component_container_isolated-5] [INFO] [1783012936.381300811] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libmap_server_core.so
 [component_container_isolated-5] [INFO] [1783012936.397195701] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
 [component_container_isolated-5] [INFO] [1783012936.397292545] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
 [component_container_isolated-5] [INFO] [1783012936.397301542] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
@@ -17,7 +17,7 @@
 [component_container_isolated-5] 	Waiting on external lifecycle transitions to activate
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [component_container_isolated-5] [INFO] [1783012936.426302241] [map_server]: Creating
-[component_container_isolated-5] [INFO] [1783012936.428542432] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libamcl_core.so
+[component_container_isolated-5] [INFO] [1783012936.428542432] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libamcl_core.so
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
 [component_container_isolated-5] [INFO] [1783012936.434304471] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
 [component_container_isolated-5] [INFO] [1783012936.434395243] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
@@ -27,7 +27,7 @@
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [component_container_isolated-5] [INFO] [1783012936.459049818] [amcl]: Creating
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012936.482993111] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libcontroller_server_core.so
+[component_container_isolated-5] [INFO] [1783012936.482993111] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libcontroller_server_core.so
 [component_container_isolated-5] [INFO] [1783012936.487142400] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
 [component_container_isolated-5] [INFO] [1783012936.487205400] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
 [component_container_isolated-5] [INFO] [1783012936.513743814] [controller_server]: 
@@ -41,19 +41,19 @@
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [component_container_isolated-5] [INFO] [1783012936.555188353] [local_costmap.local_costmap]: Creating Costmap
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012936.567752759] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libnav2_lifecycle_manager_core.so
+[component_container_isolated-5] [INFO] [1783012936.567752759] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libnav2_lifecycle_manager_core.so
 [component_container_isolated-5] [INFO] [1783012936.569508934] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
 [component_container_isolated-5] [INFO] [1783012936.569559881] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
 [component_container_isolated-5] [INFO] [1783012936.596259975] [lifecycle_manager_localization]: Creating
 [component_container_isolated-5] [INFO] [1783012936.605923918] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_localization' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012936.606099269] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libsmoother_server_core.so
+[component_container_isolated-5] [INFO] [1783012936.606099269] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libsmoother_server_core.so
 [component_container_isolated-5] [INFO] [1783012936.608584751] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
 [component_container_isolated-5] [INFO] [1783012936.608623635] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
 [component_container_isolated-5] [INFO] [1783012936.615424629] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
 [component_container_isolated-5] [INFO] [1783012936.615496425] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
 [component_container_isolated-5] [INFO] [1783012936.615678853] [map_server]: Configuring
-[component_container_isolated-5] [INFO] [1783012936.615728007] [map_io]: Loading yaml file: /home/cona/kangj/se-mppi-nav2/.claude/worktrees/paper-complete/experiments/se_mppi_utrap/maps/utrap_loc.yaml
+[component_container_isolated-5] [INFO] [1783012936.615728007] [map_io]: Loading yaml file: /home/user/kangj/se-mppi-nav2/.claude/worktrees/paper-complete/experiments/se_mppi_utrap/maps/utrap_loc.yaml
 [component_container_isolated-5] [INFO] [1783012936.615950970] [map_io]: resolution: 0.05
 [component_container_isolated-5] [INFO] [1783012936.615988251] [map_io]: origin[0]: -4.2
 [component_container_isolated-5] [INFO] [1783012936.616025642] [map_io]: origin[1]: -4.2
@@ -62,8 +62,8 @@
 [component_container_isolated-5] [INFO] [1783012936.616040751] [map_io]: occupied_thresh: 0.65
 [component_container_isolated-5] [INFO] [1783012936.616044719] [map_io]: mode: trinary
 [component_container_isolated-5] [INFO] [1783012936.616049267] [map_io]: negate: 0
-[component_container_isolated-5] [INFO] [1783012936.616290115] [map_io]: Loading image_file: /home/cona/kangj/se-mppi-nav2/.claude/worktrees/paper-complete/experiments/se_mppi_utrap/maps/utrap_loc.pgm
-[component_container_isolated-5] [INFO] [1783012936.617088632] [map_io]: Read map /home/cona/kangj/se-mppi-nav2/.claude/worktrees/paper-complete/experiments/se_mppi_utrap/maps/utrap_loc.pgm: 168 X 168 map @ 0.05 m/cell
+[component_container_isolated-5] [INFO] [1783012936.616290115] [map_io]: Loading image_file: /home/user/kangj/se-mppi-nav2/.claude/worktrees/paper-complete/experiments/se_mppi_utrap/maps/utrap_loc.pgm
+[component_container_isolated-5] [INFO] [1783012936.617088632] [map_io]: Read map /home/user/kangj/se-mppi-nav2/.claude/worktrees/paper-complete/experiments/se_mppi_utrap/maps/utrap_loc.pgm: 168 X 168 map @ 0.05 m/cell
 [component_container_isolated-5] [INFO] [1783012936.627225291] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
 [component_container_isolated-5] [INFO] [1783012936.627526173] [amcl]: Configuring
 [component_container_isolated-5] [INFO] [1783012936.627601095] [amcl]: initTransforms
@@ -79,7 +79,7 @@
 [component_container_isolated-5] [INFO] [1783012936.673663157] [map_server]: Activating
 [component_container_isolated-5] [INFO] [1783012936.673751816] [map_server]: Creating bond (map_server) to lifecycle manager.
 [component_container_isolated-5] [INFO] [1783012936.673804986] [amcl]: Received a 168 X 168 map @ 0.050 m/pix
-[component_container_isolated-5] [INFO] [1783012936.675671062] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libplanner_server_core.so
+[component_container_isolated-5] [INFO] [1783012936.675671062] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libplanner_server_core.so
 [component_container_isolated-5] [INFO] [1783012936.677240825] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
 [component_container_isolated-5] [INFO] [1783012936.677289367] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
 [component_container_isolated-5] [INFO] [1783012936.711664026] [planner_server]: 
@@ -93,7 +93,7 @@
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [component_container_isolated-5] [INFO] [1783012936.755269184] [global_costmap.global_costmap]: Creating Costmap
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012936.777775407] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libroute_server_core.so
+[component_container_isolated-5] [INFO] [1783012936.777775407] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libroute_server_core.so
 [component_container_isolated-5] [INFO] [1783012936.780239258] [lifecycle_manager_localization]: Server map_server connected with bond.
 [component_container_isolated-5] [INFO] [1783012936.780312668] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
 [component_container_isolated-5] [INFO] [1783012936.780562742] [amcl]: Activating
@@ -107,7 +107,7 @@
 [component_container_isolated-5] 	Waiting on external lifecycle transitions to activate
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/route_server' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012936.823576808] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libbehavior_server_core.so
+[component_container_isolated-5] [INFO] [1783012936.823576808] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libbehavior_server_core.so
 [component_container_isolated-5] [INFO] [1783012936.825715316] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
 [component_container_isolated-5] [INFO] [1783012936.825824342] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
 [component_container_isolated-5] [INFO] [1783012936.869069131] [behavior_server]: 
@@ -115,7 +115,7 @@
 [component_container_isolated-5] 	Waiting on external lifecycle transitions to activate
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012936.880619637] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libbt_navigator_core.so
+[component_container_isolated-5] [INFO] [1783012936.880619637] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libbt_navigator_core.so
 [component_container_isolated-5] [INFO] [1783012936.886140737] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
 [component_container_isolated-5] [INFO] [1783012936.886232141] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
 [component_container_isolated-5] [INFO] [1783012936.896684892] [lifecycle_manager_localization]: Server amcl connected with bond.
@@ -128,7 +128,7 @@
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [component_container_isolated-5] [INFO] [1783012936.939559246] [bt_navigator]: Creating
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012936.943753190] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libwaypoint_follower_core.so
+[component_container_isolated-5] [INFO] [1783012936.943753190] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libwaypoint_follower_core.so
 [component_container_isolated-5] [INFO] [1783012936.946314703] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
 [component_container_isolated-5] [INFO] [1783012936.946394464] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
 [component_container_isolated-5] [INFO] [1783012936.983739350] [waypoint_follower]: 
@@ -137,7 +137,7 @@
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [component_container_isolated-5] [INFO] [1783012936.984513853] [waypoint_follower]: Creating
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012936.993357627] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libvelocity_smoother_core.so
+[component_container_isolated-5] [INFO] [1783012936.993357627] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libvelocity_smoother_core.so
 [component_container_isolated-5] [INFO] [1783012936.994597443] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
 [component_container_isolated-5] [INFO] [1783012936.994646917] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
 [INFO] [create-3]: process has finished cleanly [pid 518244]
@@ -146,7 +146,7 @@
 [component_container_isolated-5] 	Waiting on external lifecycle transitions to activate
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012937.035753340] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libcollision_monitor_core.so
+[component_container_isolated-5] [INFO] [1783012937.035753340] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libcollision_monitor_core.so
 [component_container_isolated-5] [INFO] [1783012937.039229171] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_collision_monitor::CollisionMonitor>
 [component_container_isolated-5] [INFO] [1783012937.039315515] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_collision_monitor::CollisionMonitor>
 [component_container_isolated-5] [INFO] [1783012937.088542189] [collision_monitor]: 
@@ -154,7 +154,7 @@
 [component_container_isolated-5] 	Waiting on external lifecycle transitions to activate
 [component_container_isolated-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/collision_monitor' in container '/nav2_container'
-[component_container_isolated-5] [INFO] [1783012937.092086267] [nav2_container]: Load Library: /home/cona/micromamba/envs/ros2/lib/libopennav_docking_core.so
+[component_container_isolated-5] [INFO] [1783012937.092086267] [nav2_container]: Load Library: /home/user/micromamba/envs/ros2/lib/libopennav_docking_core.so
 [component_container_isolated-5] [INFO] [1783012937.095196636] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<opennav_docking::DockingServer>
 [component_container_isolated-5] [INFO] [1783012937.095314215] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<opennav_docking::DockingServer>
 [component_container_isolated-5] [INFO] [1783012937.143629052] [docking_server]: 

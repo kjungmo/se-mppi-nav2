@@ -13,9 +13,9 @@
     "utrap_bench.launch.py",
     "headless:=True",
     "use_rviz:=False",
-    "params_file:=/home/cona/kangj/se-mppi-nav2/.claude/worktrees/submission-audit/experiments/results_pilot_rerun/trials/correct__s1_utrap__A_stock__O__rep0/params.yaml",
+    "params_file:=/home/user/kangj/se-mppi-nav2/.claude/worktrees/submission-audit/experiments/results_pilot_rerun/trials/correct__s1_utrap__A_stock__O__rep0/params.yaml",
     "use_sim_time:=True",
-    "map:=/home/cona/kangj/se-mppi-nav2/.claude/worktrees/submission-audit/experiments/se_mppi_utrap/maps/utrap_loc.yaml",
+    "map:=/home/user/kangj/se-mppi-nav2/.claude/worktrees/submission-audit/experiments/se_mppi_utrap/maps/utrap_loc.yaml",
     "x_pose:=-3.0",
     "y_pose:=0.0",
     "yaw:=0.0"
@@ -47,7 +47,7 @@
       "xsimd-11.2.0-h00ab1b0_0",
       "xtensor-0.25.0-h00ab1b0_0"
     ],
-    "check_mppi_rollout": "OK: /home/cona/micromamba/envs/semppi_rerun/lib/libmppi_controller.so rolls trajectories out correctly (24576 rollout points within 1e-03 m of the closed form, worst 8.3e-07 m).",
+    "check_mppi_rollout": "OK: /home/user/micromamba/envs/semppi_rerun/lib/libmppi_controller.so rolls trajectories out correctly (24576 rollout points within 1e-03 m of the closed form, worst 8.3e-07 m).",
     "check_mppi_rollout_exit": 0,
     "repo_commit": "f152e2167ca1c87b184b1bf42b770cf353786240",
     "tracked_inputs_modified": "",

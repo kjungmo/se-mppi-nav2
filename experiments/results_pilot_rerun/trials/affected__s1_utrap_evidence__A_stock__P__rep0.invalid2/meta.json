@@ -13,9 +13,9 @@
     "utrap_bench.launch.py",
     "headless:=True",
     "use_rviz:=False",
-    "params_file:=/home/cona/kangj/se-mppi-nav2/.claude/worktrees/submission-audit/experiments/results_pilot_rerun/trials/affected__s1_utrap_evidence__A_stock__P__rep0/params.yaml",
+    "params_file:=/home/user/kangj/se-mppi-nav2/.claude/worktrees/submission-audit/experiments/results_pilot_rerun/trials/affected__s1_utrap_evidence__A_stock__P__rep0/params.yaml",
     "use_sim_time:=True",
-    "map:=/home/cona/kangj/se-mppi-nav2/.claude/worktrees/submission-audit/experiments/se_mppi_utrap/maps/utrap_loc.yaml",
+    "map:=/home/user/kangj/se-mppi-nav2/.claude/worktrees/submission-audit/experiments/se_mppi_utrap/maps/utrap_loc.yaml",
     "x_pose:=0.0",
     "y_pose:=0.0",
     "yaw:=0.0"
@@ -46,7 +46,7 @@
       "xsimd-7.6.0-h4bd325d_0",
       "xtensor-0.23.9-h4bd325d_0"
     ],
-    "check_mppi_rollout": "[ros2run]: Process exited with failure 1\nFAILED: the loaded nav2_mppi_controller library (/home/cona/micromamba/envs/ros2/lib/libmppi_controller.so) integrates sampled trajectories wrongly: a straight 0.3 m/s rollout at heading 0 ends at x = -0.930 m (expected +0.960 m); 20992 of 24576 rollout points are more than 1e-03 m from the closed form (worst finite deviation 1.890 m). The optimizer would s",
+    "check_mppi_rollout": "[ros2run]: Process exited with failure 1\nFAILED: the loaded nav2_mppi_controller library (/home/user/micromamba/envs/ros2/lib/libmppi_controller.so) integrates sampled trajectories wrongly: a straight 0.3 m/s rollout at heading 0 ends at x = -0.930 m (expected +0.960 m); 20992 of 24576 rollout points are more than 1e-03 m from the closed form (worst finite deviation 1.890 m). The optimizer would s",
     "check_mppi_rollout_exit": 1,
     "repo_commit": "ff649c8f0eb0f0533c32510862eaf46cef7253ac",
     "tracked_inputs_modified": "",

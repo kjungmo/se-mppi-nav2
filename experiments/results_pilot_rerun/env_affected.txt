@@ -1,4 +1,4 @@
-List of packages in environment: "/home/cona/micromamba/envs/ros2"
+List of packages in environment: "/home/user/micromamba/envs/ros2"
 
   Name                                              Version             Build                  Channel        
 ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
