@@ -226,7 +226,7 @@ on Humble (compile-time switch `NAV2_SE_CONTROLLER_HUMBLE_API`):
   evaluated**: every reported result comes from the Jazzy stack or the 2D
   benchmark.
 - **The RoboStack Humble `nav2_mppi_controller` binary is affected by the defect
-  below, and no corrected Humble binary exists.** The controller refuses to
+  below. `_29`, the newest build on 2026-12-29, still has it.** The controller refuses to
   configure on it. CI builds `nav2_mppi_controller` 1.1.20 from source without
   `-ffast-math` and tests on that.
 - Humble's MPPI 1.1.20 is not reproducible run to run with the stock critic
@@ -268,10 +268,18 @@ finite.
 |---|---|---|---|
 | Humble | `ros-humble-nav2-mppi-controller 1.1.20 np2py312h2ed9cc7_18` (robostack-staging) | **affected** | measured (CI: the direction test fails on it) |
 | Humble | `ros2-nav2-mppi-controller 1.1.20 np2py314h53a0733_20` (robostack-staging) | **affected** | measured (`check_mppi_rollout`, 2026-10-11) |
+| Humble | `ros2-nav2-mppi-controller 1.1.20 np2py314hf577b32_22` (robostack-humble) | **affected** | measured (same check code, 2026-12-29) |
+| Humble | `ros2-nav2-mppi-controller 1.1.20 np2py314hf577b32_29` (robostack-humble; newest on 2026-12-29) | **affected** | measured (same check code, 2026-12-29) |
 | Jazzy | `ros-jazzy-nav2-mppi-controller 1.3.11 np2py312h2ed9cc7_16` (robostack-jazzy) | **affected** | measured (direction test and `check_mppi_rollout`, 2026-10-11) |
 | Jazzy | `ros2-nav2-mppi-controller 1.3.12 np2py312h2ed9cc7_21` | **affected** | reported in the upstream issue; not run here |
 | Jazzy | `ros2-nav2-mppi-controller 1.3.12 np2py312h84585a2_22` | corrected per upstream | its conda recipe removes `-ffast-math`; not run here |
 | Jazzy | `ros2-nav2-mppi-controller 1.3.13 np2py312h405a742_25` (mutex `jazzy_25`) | **correct** | measured; the build CI is pinned to |
+| Jazzy | `ros2-nav2-mppi-controller 1.3.13 np2py314hf577b32_27` (robostack-jazzy) | **correct** | measured (same check code, 2026-12-29) |
+| Jazzy | `ros2-nav2-mppi-controller 1.3.14 np2py314hf577b32_31` (robostack-jazzy; newest on 2026-12-29) | **correct** | measured (same check code, 2026-12-29) |
+
+The 2026-12-29 rows ran `mppi_rollout_check.cpp` against the packaged library on
+linux-64. The controller itself was not run on those builds. Humble build `_25`
+was not run.
 
 Other sources (apt binaries, your own source build) were not tested; the check
 below tells.
